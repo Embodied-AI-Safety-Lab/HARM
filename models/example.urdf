@@ -1,0 +1,191 @@
+<robot name="synthetic">
+  <link name="pelvis">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="10" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="left_ankle_roll_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="1" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis00" type="revolute">
+    <parent link="left_shin_link" />
+    <child link="left_ankle_roll_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="left_forearm_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="2" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis01" type="revolute">
+    <parent link="left_upper_arm_link" />
+    <child link="left_forearm_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="left_hand_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="3" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis02" type="revolute">
+    <parent link="left_forearm_link" />
+    <child link="left_hand_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="left_shin_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="1" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis03" type="revolute">
+    <parent link="left_thigh_link" />
+    <child link="left_shin_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="left_thigh_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="2" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis04" type="revolute">
+    <parent link="pelvis" />
+    <child link="left_thigh_link" />
+    <origin xyz="0 0.18 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="left_upper_arm_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="3" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis05" type="revolute">
+    <parent link="torso_link" />
+    <child link="left_upper_arm_link" />
+    <origin xyz="0 0.18 0.2" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_ankle_roll_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="1" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis06" type="revolute">
+    <parent link="right_shin_link" />
+    <child link="right_ankle_roll_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_forearm_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="2" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis07" type="revolute">
+    <parent link="right_upper_arm_link" />
+    <child link="right_forearm_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_hand_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="3" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis08" type="revolute">
+    <parent link="right_forearm_link" />
+    <child link="right_hand_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_shin_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="1" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis09" type="revolute">
+    <parent link="right_thigh_link" />
+    <child link="right_shin_link" />
+    <origin xyz="0 0 -0.21" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_thigh_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="2" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis10" type="revolute">
+    <parent link="pelvis" />
+    <child link="right_thigh_link" />
+    <origin xyz="0 -0.18 -0.21" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="right_upper_arm_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="3" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis11" type="revolute">
+    <parent link="torso_link" />
+    <child link="right_upper_arm_link" />
+    <origin xyz="0 -0.18 0.2" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+  <link name="torso_link">
+    <inertial>
+      <origin xyz="0 0 -0.08" />
+      <mass value="1" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.01" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="axis12" type="revolute">
+    <parent link="pelvis" />
+    <child link="torso_link" />
+    <origin xyz="0 0 0.2" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.5" upper="1.5" velocity="8" effort="20" />
+  </joint>
+</robot>

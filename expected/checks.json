@@ -1,0 +1,328 @@
+{
+  "E0": {
+    "population": [
+      69,
+      210
+    ],
+    "frames": 251,
+    "peak": 1.212878701,
+    "P1": 1
+  },
+  "E1": {
+    "methods/B2_Raw208FK": [
+      0.417,
+      0.603,
+      0.158,
+      0.236,
+      0.137,
+      0.297,
+      21
+    ],
+    "methods/B3_MuJoCoStabilized": [
+      0.56,
+      0.777,
+      0.355,
+      0.449,
+      0.179,
+      0.358,
+      20
+    ],
+    "methods/M1_PhysicsRidge": [
+      0.37,
+      0.497,
+      0.147,
+      0.216,
+      0.156,
+      0.296,
+      23
+    ],
+    "delta": -0.047,
+    "ci": [
+      -0.111,
+      0.018
+    ]
+  },
+  "E2": {
+    "speed_ANY_test/counts": [
+      13,
+      0,
+      14,
+      2
+    ],
+    "speed_ANY_all/counts": [
+      29,
+      4,
+      24,
+      4
+    ]
+  },
+  "E3": {
+    "local/B2_Raw208FK_P1_test": [
+      102,
+      100,
+      230,
+      2
+    ],
+    "local/B2_Raw208FK_P1_all": [
+      139,
+      137,
+      495,
+      9
+    ],
+    "local/B2_Raw208FK_P2_all": [
+      0,
+      0,
+      40,
+      0
+    ],
+    "local/B3_MuJoCoStabilized_P1_test": [
+      26,
+      26,
+      230,
+      8
+    ],
+    "local/M1_PhysicsRidge_P1_test": [
+      103,
+      101,
+      230,
+      2
+    ],
+    "budget": [
+      [
+        170.9335181,
+        3731,
+        176,
+        91,
+        12,
+        0
+      ],
+      [
+        302.65432586,
+        4429,
+        214,
+        102,
+        19,
+        0
+      ],
+      [
+        645.93305633,
+        4745,
+        228,
+        102,
+        19,
+        0
+      ]
+    ],
+    "video/available": 307,
+    "video/high": 491,
+    "video/high_hit": 153,
+    "video/hit": 155,
+    "video/T3": 815,
+    "video/kept": 0,
+    "controlled/HARM2_Dense208_FineWin": 459
+  },
+  "E4": {
+    "P1_ANY_all/counts": [
+      26,
+      3,
+      23,
+      9
+    ],
+    "P1_ANY_test/counts": [
+      13,
+      1,
+      11,
+      4
+    ],
+    "P1_ANY_all/speed_only/counts": [
+      25,
+      8,
+      18,
+      10
+    ],
+    "P1_ANY_all/U": 23,
+    "P2_ANY_all/U": 38
+  },
+  "E5": {
+    "top10": 47,
+    "hidden": [
+      66,
+      606
+    ],
+    "test": [
+      0,
+      0,
+      0,
+      0,
+      9,
+      24,
+      81,
+      102,
+      102,
+      102
+    ]
+  },
+  "E6": {
+    "total": 231419,
+    "coarse": 64,
+    "fine": 62927,
+    "subset": [
+      2131,
+      1625,
+      0
+    ],
+    "train": [
+      54,
+      61
+    ],
+    "other": [
+      121463,
+      120816,
+      1379,
+      1185,
+      9804
+    ],
+    "test": [
+      1521,
+      1515,
+      26,
+      21,
+      109
+    ],
+    "lite": [
+      77619,
+      88227,
+      79,
+      968
+    ],
+    "sampled": [
+      873,
+      696,
+      626.26
+    ]
+  },
+  "E7": {
+    "attribution": [
+      2988,
+      92,
+      92,
+      2891
+    ],
+    "links": [
+      96,
+      96,
+      0,
+      36
+    ],
+    "listings": 2988,
+    "physical": 2553,
+    "cells": 663780,
+    "P1_cell": [
+      9716,
+      148
+    ],
+    "speed": [
+      1374,
+      768
+    ],
+    "current": 191,
+    "P1": [
+      0,
+      1187,
+      122,
+      1242,
+      2
+    ],
+    "P2": [
+      0,
+      2452,
+      5,
+      94,
+      2
+    ],
+    "P4": [
+      21,
+      1166,
+      123,
+      1241,
+      2
+    ],
+    "publisher/1": 672,
+    "publisher/2": 1197,
+    "publisher/4": 0.96060788,
+    "video_sample": [
+      23,
+      58
+    ],
+    "ci": [
+      0.4569815981667532,
+      0.5145120698157357
+    ]
+  },
+  "E8": {
+    "passed": 190,
+    "T3": 65,
+    "below": [
+      102,
+      1,
+      6
+    ],
+    "unknown": 2,
+    "cases/120/peak": 3.57522763,
+    "cases/120/tiers": [
+      2,
+      1,
+      2
+    ],
+    "cases/111/peak": 6.4901827,
+    "cases/4243/peak": 5.66332643,
+    "cases/feedback1/peak": 7.138814,
+    "cases/feedback2/peak": 6.500293990009541,
+    "cases/feedback3/peak": 5.928055,
+    "cases/111/mean_envelope": 0.896951877002,
+    "cases/120/mean_envelope": 1.03687184167,
+    "cases/4243/mean_envelope": 0.342183272592
+  },
+  "E9": {
+    "sensitivity/P1_omit/3": 59,
+    "sensitivity/P1_5pct/3": 1429,
+    "sensitivity/P1_10pct/3": 1613,
+    "blind": [
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ]
+    ],
+    "agreement": [
+      72,
+      72
+    ],
+    "maxima": [
+      7.967,
+      38.25
+    ],
+    "independent/0": 6381,
+    "frames": [
+      959890,
+      280
+    ]
+  },
+  "E10": {
+    "subset_curves": 2131,
+    "partition_difference": 0
+  }
+}

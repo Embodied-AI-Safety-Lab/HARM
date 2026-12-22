@@ -1,0 +1,48 @@
+HARM | AE45-r4 | NDSS 2027 submission 1162
+Copyright (c) 2026 HARM contributors
+
+This distribution contains two separately licensed sets of materials.
+Use the license for the file in question. The two licenses are not
+alternative choices for the same file.
+
+1. Software, associated documentation and synthetic examples
+SPDX-License-Identifier: MIT
+
+The HARM contributors license the original implementation, tests, scripts,
+build files, synthetic model and trajectory, protocol and accompanying
+software documentation under the MIT License. Its full text and copyright
+notice are in LICENSES/MIT.txt. Keep both notices with substantial copies.
+
+2. Research data and fitted numerical parameters
+SPDX-License-Identifier: CC-BY-4.0
+
+The HARM contributors license their rights in data/, expected/, delta/data/, delta/expected/,
+configs/vision.json and claims.csv under the Creative Commons Attribution
+4.0 International Public License. See LICENSES/CC-BY-4.0.txt and
+https://creativecommons.org/licenses/by/4.0/legalcode.en .
+This covers the contributors' copyright and, where applicable, their
+sui generis database rights in the released research material.
+It permits sharing and adaptation, including commercial reuse, subject
+to the license terms. Attribute the material, retain the supplied notices,
+give the license link, identify changes, and retain prior change notices.
+Do not imply endorsement.
+
+Suggested attribution
+HARM contributors (2026). HARM research data, AE45-r4. Artifact for
+"When Humanoid Robots Break Asimov's First Law: Understanding Physical
+Risks in Third-Party Robot Action Marketplaces". CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Keep the source link or version DOI when supplied and indicate changes.
+
+3. Scope
+FILE_LICENSES.csv identifies the applicable terms for each file. License
+texts and this notice retain their own legal status. The grants above
+apply only to rights held or controlled by the licensors. They do not
+license third-party software, publications, standards, platform content,
+vendor assets, trademarks, privacy or publicity rights. Facts or other
+elements outside the scope of exclusive rights remain available under
+applicable law. See THIRD_PARTY.md and SOURCES.csv for provenance.
+
+The artifact is supplied without warranties as set out in the respective
+licenses. It reports conditional evidence, with no safety certification,
+clinical prediction or endorsement by a manufacturer or standards body.

@@ -1,0 +1,36 @@
+{
+  "revision": "AE45-r4",
+  "Hz": 50,
+  "phase_bins": 20,
+  "regions": 13,
+  "points_per_region": 16,
+  "minimum_direction_ms": 0.001,
+  "speed_screen_ms": 4,
+  "group_ms": 1.5,
+  "local_match_s": 0.2,
+  "bootstrap": [
+    2000,
+    20261216
+  ],
+  "calibration_seed": 20261213,
+  "publisher_shuffle": [
+    5000,
+    20261217
+  ],
+  "sampling_seeds": [
+    20261216,
+    20261265
+  ],
+  "unknown": 4,
+  "listing_bootstrap": {
+    "samples": 2000,
+    "seed": 20261217,
+    "method": "random.Random.choices on sorted blocks, quantile of listing shares"
+  },
+  "pruning_randomization": "100 draws from NumPy default_rng([20261219+i, numeric_alias]), i=0..99",
+  "case_mean": "Trapezoidal time mean of 50 Hz surface speed envelope",
+  "sampling_design": "50 unordered study selections per configuration, recompute unions and cost. Independent draws on released keys in sampling_fresh.csv.",
+  "sampling_cap": 8,
+  "conditions": "Deduplicated positive predicates. First matching key retained.",
+  "pain_model": "Active branches of min(a+b/m) for positive mass"
+}

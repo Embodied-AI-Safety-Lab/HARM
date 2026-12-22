@@ -1,0 +1,22 @@
+input,origin,stage,rights
+data/bank.npz,market normalized descriptors,not raw; see dictionary,CC-BY-4.0
+data/conditions.csv.gz,cleared r3 reduced decision predicates (see ../SOURCES.csv),not raw; see dictionary,CC-BY-4.0
+data/controlled.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/dense.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/execution.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/gate.csv.gz,PC run summaries or scored channels,not raw; see dictionary,CC-BY-4.0
+data/historical.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/native.csv.gz,PC run summaries or scored channels,not raw; see dictionary,CC-BY-4.0
+data/pain_model.csv.gz,cleared r3 reduced decision predicates (see ../SOURCES.csv),not raw; see dictionary,CC-BY-4.0
+data/physical.csv.gz,PC run summaries or scored channels,not raw; see dictionary,CC-BY-4.0
+data/pricing.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/proxy.csv.gz,PC run summaries or scored channels,not raw; see dictionary,CC-BY-4.0
+data/rank_features.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/reference_design.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/source.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/split.csv.gz,revision numeric derivatives,not raw; see dictionary,CC-BY-4.0
+data/variant.npy,market normalized descriptors,not raw; see dictionary,CC-BY-4.0
+data/video.csv.gz,PC run summaries or scored channels,not raw; see dictionary,CC-BY-4.0
+expected/partition.npy,verification only,not raw; see dictionary,CC-BY-4.0
+expected/plan.csv.gz,verification only,not raw; see dictionary,CC-BY-4.0
+expected/video_pc.csv.gz,verification only,not raw; see dictionary,CC-BY-4.0

@@ -1,0 +1,20 @@
+study,source_key,title,year,note
+Cormier2010,cormier2010tolerance,The tolerance of the nasal bone to blunt impact,2010,PMC3242551. Omit all rows for the leave-study-out test.
+study1,xiong2018biomechanical,Biomechanical Responses and Injury Characteristics of Knee Joints under Longitudinal Impacts of Different Velocities,2018,
+study2,grigoriadis2019lower,Lower Limb Posture Affects the Mechanism of Injury in Under-Body Blast: Grigoriadis et al.,2019,
+study3,thompson2023structural,The Structural Response of the Human Head to a Vertex Impact: DW Thompson-Bagshaw et al.,2023,
+study4,lebarbe2018human,"Human shoulder response to lateral impact in intermediate loading conditions between high-velocity, short-duration and low-velocity, long-duration",2018,
+study5,gallenberger2013biomechanics,Biomechanics of foot/ankle trauma with variable energy impacts,2013,
+study6,yoganandan2013biomechanics,Biomechanics of human thoracolumbar spinal column trauma from vertical impact loading,2013,
+study7,vander2003statistically,Statistically and biomechanically based criterion for impact-induced skull fracture,2003,
+study8,fleps2018novel,A novel sideways fall simulator to study hip fractures ex vivo,2018,
+study9,palanca2021body,Body Anthropometry and Bone Strength Conjointly Determine the Risk of Hip Fracture in a Sideways Fall: Palanca et al.,2021,
+study10,delye2007biomechanics,Biomechanics of frontal skull fracture,2007,
+study11,kennedy2004lateral,Lateral and posterior dynamic bending of the mid-shaft femur: fracture risk curves for the adult population,2004,
+study12,lenz2023influence,Influence of rotator cuff preload on fracture configuration in proximal humerus fractures: a proof of concept for fracture simulation,2023,
+study13,hardy2001development,"Development and refinement of abdominal-response corridors. Project D2a, Development of a reusable, rate-sensitive abdomen.",2001,
+study14,wegmann2014sequence,Sequence of the Essex-Lopresti lesion—a high-speed video documentation and kinematic analysis,2014,
+study15,revel2022influence,Influence of loading conditions in finite element analysis assessed by HR--pQCT on ex vivo fracture prediction,2022,
+study16,S2,Lateral and posterior dynamic bending of the mid-shaft femur: fracture risk curves for the adult population,2004,Supplementary catalog entry. Same publication as study11.
+study17,desmoulin2011method,Method to investigate contusion mechanics in living humans,2011,Lower leg example. R205.
+study18,S1,Force/Deflection and Fracture Characteristics of the Temporo-parietal Region of the Human Head,1991,Supplementary entry S1.

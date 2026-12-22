@@ -1,0 +1,46 @@
+path,terms,scope
+CITATION.cff,MIT,"Protocol, software documentation or metadata"
+FILE_LICENSES.csv,MIT,"Protocol, software documentation or metadata"
+LICENSE,License notice,Legal notice or license text
+MANIFEST.csv,MIT,"Protocol, software documentation or metadata"
+README.md,MIT,"Protocol, software documentation or metadata"
+SHA256SUMS,MIT,"Protocol, software documentation or metadata"
+SOURCES.csv,MIT,"Protocol, software documentation or metadata"
+THIRD_PARTY.md,MIT,"Protocol, software documentation or metadata"
+base.py,MIT,HARM implementation or tests
+budget.py,MIT,HARM implementation or tests
+check.py,MIT,HARM implementation or tests
+cluster.py,MIT,HARM implementation or tests
+data/bank.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/conditions.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/controlled.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/dense.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/execution.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/gate.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/historical.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/native.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/pain_model.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/physical.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/pricing.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/proxy.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/rank_features.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/reference_design.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/source.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/split.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/variant.npy,CC-BY-4.0,Pseudonymous or derived research inputs
+data/video.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+detector.py,MIT,HARM implementation or tests
+dtw.c,MIT,HARM implementation or tests
+dynamics.py,MIT,HARM implementation or tests
+expected/partition.npy,CC-BY-4.0,Validation reference only
+expected/plan.csv.gz,CC-BY-4.0,Validation reference only
+expected/video_pc.csv.gz,CC-BY-4.0,Validation reference only
+install.sh,MIT,HARM implementation or tests
+main.py,MIT,HARM implementation or tests
+mechanics.py,MIT,HARM implementation or tests
+pc.py,MIT,HARM implementation or tests
+refit.py,MIT,HARM implementation or tests
+requirements.lock,MIT,"Protocol, software documentation or metadata"
+run.sh,MIT,HARM implementation or tests
+sim_example.py,MIT,HARM implementation or tests
+windows.py,MIT,HARM implementation or tests

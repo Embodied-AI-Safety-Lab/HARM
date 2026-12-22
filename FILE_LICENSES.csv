@@ -1,0 +1,124 @@
+path,terms,scope
+.gitignore,MIT,"Protocol, software documentation or metadata"
+CITATION.cff,MIT,"Protocol, software documentation or metadata"
+CLAIMS.md,MIT,"Protocol, software documentation or metadata"
+DATA_AVAILABILITY.md,MIT,"Protocol, software documentation or metadata"
+Dockerfile,MIT,"Protocol, software documentation or metadata"
+FILE_LICENSES.csv,MIT,"Protocol, software documentation or metadata"
+LICENSE,License notice,Legal notice or license text
+LICENSES/CC-BY-4.0.txt,License notice,Legal notice or license text
+LICENSES/MIT.txt,License notice,Legal notice or license text
+MANIFEST.csv,MIT,"Protocol, software documentation or metadata"
+README.md,MIT,"Protocol, software documentation or metadata"
+SHA256SUMS,MIT,"Protocol, software documentation or metadata"
+SOURCES.csv,MIT,"Protocol, software documentation or metadata"
+THIRD_PARTY.md,MIT,"Protocol, software documentation or metadata"
+assets/overview.png,CC-BY-4.0,Fitted fold trees or paper figure
+claims.csv,CC-BY-4.0,"Protocol, software documentation or metadata"
+configs/protocol.json,MIT,"Protocol, software documentation or metadata"
+configs/vision.json,CC-BY-4.0,Fitted fold trees or paper figure
+data/agreement.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/attribution.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/blind.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_111.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_120.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_4243.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_feedback1.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_feedback2.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/case_feedback3.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/catalog.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/cells.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/conditions.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/controlled.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/curves.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/dense.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/descriptors.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/episodes.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/execution.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/extrema.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/features.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/holdout_feedback.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/imu.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/link.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/membership.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/pain_model.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/plan.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/population.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/random_design.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/sim_descriptors.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/simulation.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/source.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/split.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/train_feedback.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/validation.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/video_targets.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+data/vision.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/CITATION.cff,MIT,"Protocol, software documentation or metadata"
+delta/FILE_LICENSES.csv,MIT,"Protocol, software documentation or metadata"
+delta/LICENSE,License notice,Legal notice or license text
+delta/MANIFEST.csv,MIT,"Protocol, software documentation or metadata"
+delta/README.md,MIT,"Protocol, software documentation or metadata"
+delta/SHA256SUMS,MIT,"Protocol, software documentation or metadata"
+delta/SOURCES.csv,MIT,"Protocol, software documentation or metadata"
+delta/THIRD_PARTY.md,MIT,"Protocol, software documentation or metadata"
+delta/base.py,MIT,HARM implementation or tests
+delta/budget.py,MIT,HARM implementation or tests
+delta/check.py,MIT,HARM implementation or tests
+delta/cluster.py,MIT,HARM implementation or tests
+delta/data/bank.npz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/conditions.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/controlled.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/dense.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/execution.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/gate.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/historical.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/native.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/pain_model.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/physical.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/pricing.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/proxy.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/rank_features.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/reference_design.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/source.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/split.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/variant.npy,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/data/video.csv.gz,CC-BY-4.0,Pseudonymous or derived research inputs
+delta/detector.py,MIT,HARM implementation or tests
+delta/dtw.c,MIT,HARM implementation or tests
+delta/dynamics.py,MIT,HARM implementation or tests
+delta/expected/partition.npy,CC-BY-4.0,Validation reference only
+delta/expected/plan.csv.gz,CC-BY-4.0,Validation reference only
+delta/expected/video_pc.csv.gz,CC-BY-4.0,Validation reference only
+delta/install.sh,MIT,HARM implementation or tests
+delta/main.py,MIT,HARM implementation or tests
+delta/mechanics.py,MIT,HARM implementation or tests
+delta/pc.py,MIT,HARM implementation or tests
+delta/refit.py,MIT,HARM implementation or tests
+delta/requirements.lock,MIT,"Protocol, software documentation or metadata"
+delta/run.sh,MIT,HARM implementation or tests
+delta/sim_example.py,MIT,HARM implementation or tests
+delta/windows.py,MIT,HARM implementation or tests
+evaluate.sh,MIT,HARM implementation or tests
+examples/demo.csv,MIT,Original analytic example
+expected/checks.json,CC-BY-4.0,Validation reference only
+expected/video_order.csv.gz,CC-BY-4.0,Validation reference only
+harm/base.py,MIT,HARM implementation or tests
+harm/dynamics.py,MIT,HARM implementation or tests
+harm/engine.py,MIT,HARM implementation or tests
+harm/experiments.py,MIT,HARM implementation or tests
+harm/main.py,MIT,HARM implementation or tests
+harm/market.py,MIT,HARM implementation or tests
+harm/paired.py,MIT,HARM implementation or tests
+harm/plot.py,MIT,HARM implementation or tests
+harm/products.py,MIT,HARM implementation or tests
+harm/records.py,MIT,HARM implementation or tests
+harm/vision.py,MIT,HARM implementation or tests
+install.sh,MIT,HARM implementation or tests
+models/example.json,MIT,Original analytic example
+models/example.urdf,MIT,Original analytic example
+requirements.lock,MIT,"Protocol, software documentation or metadata"
+run.sh,MIT,HARM implementation or tests
+tests/distribution.py,MIT,HARM implementation or tests
+tests/outcomes.py,MIT,HARM implementation or tests
+tests/smoke.py,MIT,HARM implementation or tests
+verify.sh,MIT,HARM implementation or tests

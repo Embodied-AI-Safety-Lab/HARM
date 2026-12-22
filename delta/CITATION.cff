@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this artifact and its accompanying paper. The submission identifier does not imply acceptance."
+title: "HARM (AE45-r4 Extension) — Artifact for When Humanoid Robots Break Asimov's First Law: Understanding Physical Risks in Third-Party Robot Action Marketplaces"
+authors:
+  - name: "HARM contributors"
+version: "AE45-r4"
+type: software
+license:
+  - "MIT"
+  - "CC-BY-4.0"
