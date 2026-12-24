@@ -4,7 +4,7 @@
 
 
 *When Humanoid Robots Break Asimov's First Law: Understanding Physical Risks in Third-Party Robot Action Marketplaces*  
-**NDSS 2027**
+
 
 [![Project Page](https://img.shields.io/badge/Project_Page-HARM_Homepage-0f5f4c?style=flat-square)](https://embodied-ai-safety-lab.github.io/harm-robot.github.io/)
 [![Venue](https://img.shields.io/badge/Venue-NDSS_2027-1e293b?style=flat-square)](https://www.ndss-symposium.org/)
@@ -157,7 +157,7 @@ HARM/
 ## Citation
 
 ```bibtex
-@inproceedings{harm2027ndss,
+@inproceedings{,
 
 }
 ```
