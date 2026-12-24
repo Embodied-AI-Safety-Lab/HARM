@@ -2,7 +2,7 @@
 
 # HARM: Hazard Analysis of Robot Motions
 
-**Official Code & Reproducible Artifact (`AE45-r4`) for:**  
+
 *When Humanoid Robots Break Asimov's First Law: Understanding Physical Risks in Third-Party Robot Action Marketplaces*  
 **NDSS 2027**
 
@@ -158,9 +158,6 @@ HARM/
 
 ```bibtex
 @inproceedings{harm2027ndss,
-  title     = {When Humanoid Robots Break Asimov's First Law: Understanding Physical Risks in Third-Party Robot Action Marketplaces},
-  author    = {HARM Contributors},
-  booktitle = {Proceedings of the Network and Distributed System Security Symposium (NDSS)},
-  year      = {2027}
+
 }
 ```
